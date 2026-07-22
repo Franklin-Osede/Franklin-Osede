@@ -1,22 +1,19 @@
-
 <h1 align="center">
     <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Hi+There!+👋;+I'm+Franklin+Osede!;" />
 </h1>
-
-<h3 align="center">A passionate Blockchain & Full-Stack Software developer </h3>
-
+<h3 align="center">Senior Platform & DevOps Engineer</h3>
 <br/>
-
 <div align="center">
  
- 🔭 Working at [Domoblock](https://www.domoblock.io/)  
+ 🔭 Currently at Allianz (via NTT Data) — managing EKS clusters, CI/CD pipelines, and cloud platform infrastructure
  
- 🌱 I’m currently mastering my skills **Smart Contracts, Web3 Security, DevOps**
+ 🌱 Deepening expertise in **Kubernetes, AWS EKS, Terraform, and GitOps**
 
-💬 Ask me about **Solidity, Rust, JavaScript, TypeScript Node.js, React, ... or anything [here](https://github.com/fran1014/fran1014/issues)**
+ 🛠️ Building in **Go** | Open source: **[kube-time-machine](https://github.com/fran1014/kube-time-machine)**
+
+💬 Ask me about **Kubernetes, AWS, Go, NestJS, distributed systems, or backend reliability**
 
 📫 Reach me on [LinkedIn](https://www.linkedin.com/in/franklinosede/) or visit my [Portfolio](https://www.franklin-osede.com/)  
-
  </div>
  
 <div align="center"> 
@@ -27,22 +24,19 @@
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank" />
   </a>
   <a href="https://www.franklin-osede.com/" target="_blank">
-     <img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=todoist&logoColor=white" target="_blank" /> <!-- sqlite, safari, google-chrome are other good icon options -->
+     <img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=todoist&logoColor=white" target="_blank" />
   </a>
 </div>
-
  <hr/>
  
 <h2 align="center">⚒️ Languages-Frameworks-Tools ⚒️</h2>
 <br/>
 <div align="center">
-    <img src="https://skillicons.dev/icons?i=solidity,rust,react,redux,javascript,ts,nextjs,githubactions,html,css,github,figma,tailwind,git,kubernetes" />
-    <img src="https://skillicons.dev/icons?i=vue,remix,nodejs,python,aws,docker,gcp,express,mongodb,linux,mysql,terraform,jenkins" /><br>
+    <img src="https://skillicons.dev/icons?i=go,kubernetes,aws,terraform,jenkins,githubactions,docker,linux,bash,git" />
+    <img src="https://skillicons.dev/icons?i=nodejs,ts,nestjs,react,nextjs,python,mongodb,postgres,github,grafana" /><br>
 </div>
-
 <br/>
 <hr/>
-
 <div align="center">
   <h2>🐍 My Contributions 🐍</h2>
   <br>
@@ -50,25 +44,16 @@
   
   <br/><br/><br/>
 </div>
-
 <hr/>
-
 <h2 align="center">⚡ Stats ⚡</h2>
 <br>
 <div align=center>
-  <img width=390 src="https://github-readme-streak-stats-salesp07.vercel.app/?user=salesp07&count_private=true&theme=react&border_radius=10" alt="streak stats"/>
-  <img width=390 src="https://github-readme-stats-salesp07.vercel.app/api?username=salesp07&count_private=true&show_icons=true&theme=react&rank_icon=github&border_radius=10" alt="readme stats" />
+  <img width=390 src="https://github-readme-streak-stats-salesp07.vercel.app/?user=fran1014&count_private=true&theme=react&border_radius=10" alt="streak stats"/>
+  <img width=390 src="https://github-readme-stats-salesp07.vercel.app/api?username=fran1014&count_private=true&show_icons=true&theme=react&rank_icon=github&border_radius=10" alt="readme stats" />
   <br/>
-  <img width=325 align="center" src="https://github-readme-stats-salesp07.vercel.app/api/top-langs/?username=salesp07&hide=HTML&langs_count=8&layout=compact&theme=react&border_radius=10&size_weight=0.5&count_weight=0.5&exclude_repo=github-readme-stats" alt="top langs" />
+  <img width=325 align="center" src="https://github-readme-stats-salesp07.vercel.app/api/top-langs/?username=fran1014&hide=HTML&langs_count=8&layout=compact&theme=react&border_radius=10&size_weight=0.5&count_weight=0.5&exclude_repo=github-readme-stats" alt="top langs" />
 </div>
-
 <br/><br/>
-
 <hr/>
-
 <br/>
-
-
-
 <br/>
-
