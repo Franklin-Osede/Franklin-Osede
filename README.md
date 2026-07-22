@@ -5,7 +5,7 @@
 <br/>
 <div align="center">
  
- 🔭 Currently at Allianz (via NTT Data) — managing EKS clusters, CI/CD pipelines, and cloud platform infrastructure
+ 🔭 Currently at Allianz — managing EKS clusters, CI/CD pipelines, and cloud platform infrastructure
  
  🌱 Deepening expertise in **Kubernetes, AWS EKS, Terraform, and GitOps**
 
