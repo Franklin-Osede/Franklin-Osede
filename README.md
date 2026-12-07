@@ -1,20 +1,15 @@
 <h1 align="center">Franklin Osede</h1>
-<h3 align="center">Senior Platform & DevOps Engineer · Kubernetes · AWS · Go · Terraform</h3>
-<p align="center">Spain-based · Open to remote roles (US and EU time zones)</p>
+<h3 align="center">Senior Platform & DevOps Engineer</h3>
+
+<p align="center">
+I build and run the platforms other engineers ship on: Kubernetes, cloud infrastructure, CI/CD and the tooling around them.
+<br/><br/>
+I started as a software engineer, so I solve platform problems with code, mostly Go.
+<br/><br/>
+I care about reliability: knowing what changed, catching it early, and recovering fast.
+</p>
 <br/>
-<div align="center">
- 
- 🔭 Currently at Allianz — managing EKS clusters, CI/CD pipelines, and cloud platform infrastructure
- 
- 🌱 Deepening expertise in **Kubernetes, AWS EKS, Terraform, and GitOps**
 
- 🛠️ Building in **Go** | Open source: **[kube-time-machine](https://github.com/Franklin-Osede/kube-time-machine)**
-
-💬 Ask me about **Kubernetes, AWS, Go, NestJS, distributed systems, or backend reliability**
-
-📫 Reach me on [LinkedIn](https://www.linkedin.com/in/franklinosede/) or visit my [Portfolio](https://www.franklin-osede.com/)  
- </div>
- 
 <div align="center"> 
   <a href="mailto:franklin.op@hotmail.com">
     <img src="https://img.shields.io/badge/Email-333333?style=for-the-badge&logo=maildotru&logoColor=white" />
