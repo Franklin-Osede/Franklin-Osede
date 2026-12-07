@@ -1,7 +1,6 @@
-<h1 align="center">
-    <img src="https://readme-typing-svg.demolab.com/?font=Righteous&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Hi+There!+👋;+I'm+Franklin+Osede!;" />
-</h1>
-<h3 align="center">Senior Platform & DevOps Engineer</h3>
+<h1 align="center">Franklin Osede</h1>
+<h3 align="center">Senior Platform & DevOps Engineer · Kubernetes · AWS · Go · Terraform</h3>
+<p align="center">Spain-based · Open to remote roles (US and EU time zones)</p>
 <br/>
 <div align="center">
  
